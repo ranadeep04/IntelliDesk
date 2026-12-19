@@ -54,6 +54,22 @@ PDF Upload → Text Extraction → Text Chunking → Embeddings → FAISS Retrie
 
 User Question → Django Backend → Ollama (Gemma 2) → AI Response
 
+
+## Application Screenshots
+
+### Login Page
+![IntelliDesk Login](screenshots/login.png)
+
+### Dashboard
+![IntelliDesk Dashboard](screenshots/dashboard.png)
+
+### Document Mode
+![Document Question Answering](screenshots/document-mode.png)
+
+### General AI Mode
+![General AI Conversation](screenshots/general-ai.png)
+
+
 ## Project Structure
 
 ```text
