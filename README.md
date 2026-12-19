@@ -61,10 +61,10 @@ User Question → Django Backend → Ollama (Gemma 2) → AI Response
 ![IntelliDesk Login](screenshots/login.png)
 
 ### Dashboard
-![IntelliDesk Dashboard](screenshots/dashboard.png)
+![IntelliDesk Dashboard](screenshots/Dashboard.png)
 
 ### Document Mode
-![Document Question Answering](screenshots/document-mode.png)
+![Document Question Answering](screenshots/Document-mode.png)
 
 ### General AI Mode
 ![General AI Conversation](screenshots/general-ai.png)
