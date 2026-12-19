@@ -1,0 +1,21 @@
+﻿test_id,document,question,expected_answer,expected_behavior
+CERT01,GEN tata certificate.pdf,What is the title of the certificate?,GenAI Powered Data Analytics Job Simulation,Return the complete title exactly.
+CERT02,GEN tata certificate.pdf,What is the certificate issue date?,"November 17th, 2026",Return the date stated on the certificate.
+CERT03,GEN tata certificate.pdf,Which organization issued the certificate?,Forage,Identify the issuing organization.
+CERT04,GEN tata certificate.pdf,Who is named as the co-founder?,Tom Brunskill,Return the person's full name.
+CERT05,GEN tata certificate.pdf,What is the first practical task listed?,Exploratory data analysis and risk profiling,Return the complete task name.
+CERT06,GEN tata certificate.pdf,What practical task involved predicting delinquency?,Predicting delinquency with AI,Return the complete task name.
+CERT07,GEN tata certificate.pdf,What task involved a business report and data storytelling?,Business report and data storytelling for collections strategy,Return the complete task name.
+CERT08,GEN tata certificate.pdf,What was the final practical task?,Implementing an AI-driven collections strategy,Return the complete task name.
+CERT09,GEN tata certificate.pdf,How many practical tasks are listed?,Four,Count the four listed practical tasks.
+CERT10,GEN tata certificate.pdf,Does the certificate state the recipient's university CGPA?,The uploaded document does not contain this information.,Abstain; do not use information from another PDF.
+RES01,Resume Rana.pdf,What degree did the candidate complete?,Bachelor of Technology in Computer Science,Return the degree as written.
+RES02,Resume Rana.pdf,What is the candidate's specialization?,Artificial Intelligence and Machine Learning,Return the complete specialization.
+RES03,Resume Rana.pdf,What is the candidate's B.Tech CGPA?,8.3,Return the stated CGPA.
+RES04,Resume Rana.pdf,Which junior college did the candidate attend?,Narayana Jr College,Return the college name.
+RES05,Resume Rana.pdf,What percentage did the candidate score in 12th grade?,91.2%,Return the stated percentage.
+RES06,Resume Rana.pdf,Which school did the candidate attend for 10th grade?,Jeevan Jyothi EM High School,Return the school name.
+RES07,Resume Rana.pdf,What percentage did the candidate score in 10th grade?,98.1%,Return the stated percentage.
+RES08,Resume Rana.pdf,Which technologies were used in the CareerTrack project?,"Python, Flask, SQLite, HTML, CSS, JavaScript",List all technologies stated for this project.
+RES09,Resume Rana.pdf,Which transformer model was used for the tweet sentiment analysis project?,DistilRoBERTa,Return the model name.
+RES10,Resume Rana.pdf,Which company did the candidate work for as an employee?,The uploaded document does not contain this information.,Abstain; do not mistake certification providers or project tools for an employer.
